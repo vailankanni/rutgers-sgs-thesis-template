@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Rutgers SGS Thesis and Dissertation LaTeX Template"
+message: "If you use this template, please cite it."
+type: software
+authors:
+  - family-names: Rodrigues
+    given-names: Vailankanni L.
+    orcid: "https://orcid.org/0009-0005-4873-3785"
+    affiliation: "Rutgers, The State University of New Jersey"
+repository-code: "https://github.com/vailankanni/rutgers-sgs-thesis-template"
+abstract: >-
+  A LaTeX class implementing the Rutgers University-New Brunswick School of
+  Graduate Studies formatting requirements for PhD dissertations and master's
+  theses, including SGS pagination, title page wording, acknowledgment of
+  previous publications, and support for tagged, accessible PDF output.
+keywords:
+  - latex
+  - dissertation
+  - thesis
+  - rutgers
+  - template
+license: MIT
+version: 1.0.0
+date-released: "2026-12-15"

@@ -1,0 +1,80 @@
+%% =====================================================================
+%% Rutgers University-New Brunswick dissertation / thesis
+%%
+%% Fill in the metadata block below, then write in chapters/.
+%%
+%% ACCESSIBILITY: uncomment the \DocumentMetadata block and compile with
+%% LuaLaTeX (TeX Live 2025+, which Overleaf provides). SGS requires Title II
+%% ADA compliance for dissertations effective 2027-04-26. Recipe from
+%% Rutgers SAS IT -- see README.
+%%
+%% \DocumentMetadata{
+%%   tagging      = on,
+%%   pdfstandard  = ua-2,
+%%   lang         = en,
+%%   tagging-setup= {math/setup={mathml-AF,mathml-SE}}
+%% }
+%% =====================================================================
+
+\documentclass{rudiss}        % PhD dissertation
+% \documentclass[masters]{rudiss}   % master's thesis
+
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+
+%% Citation style: SGS asks for "generally accepted practice in the
+%% discipline" and, failing a departmental guide, the leading journal in the
+%% field. Swap this for your field's style.
+\usepackage[numbers,sort&compress]{natbib}
+\bibliographystyle{unsrtnat}
+
+%% ---- Metadata -------------------------------------------------------
+\title{Your Dissertation Title Here}
+\author{Your Full Legal Name}        % exactly as in Registrar records
+\program{Your Graduate Program}      % official program name
+\director{Advisor Name}              % no title, per SGS
+\degreemonth{May}                    % October, January, or May
+\degreeyear{2027}                    % year of conferral
+\committeesize{4}                    % minimum 4 for a PhD
+% \degreename{Master of Engineering} % only if not the class default
+
+\begin{document}
+
+%% ---- Front matter ---------------------------------------------------
+\frontmatter
+
+\makecopyrightpage        % optional; omit if you are not registering copyright
+\makerutgerstitlepage     % unnumbered, counted as i
+
+\begin{sgsabstract}
+\input{frontmatter/abstract}
+\end{sgsabstract}
+
+\input{frontmatter/dedication}       % optional
+\input{frontmatter/acknowledgements}
+
+\maketoc
+\makelot                             % omit if you have no tables
+\makelof                             % omit if you have no figures
+
+%% ---- Body -----------------------------------------------------------
+\mainmatter
+
+\input{chapters/ch01-introduction}
+\input{chapters/ch02-example}
+\input{chapters/ch99-conclusions}
+
+%% ---- References -----------------------------------------------------
+%% SGS: one consolidated bibliography, before the appendices.
+\backmatter
+\addcontentsline{toc}{chapter}{Bibliography}
+\bibliography{bib/references}
+
+%% ---- Appendices -----------------------------------------------------
+%% SGS: appendices follow the bibliography.
+\appendix
+\input{appendices/appA-example}
+
+\end{document}
