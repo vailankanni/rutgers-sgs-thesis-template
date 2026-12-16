@@ -142,18 +142,6 @@ from published papers, whether a list of abbreviations may follow the list of
 figures, and whether a LuaLaTeX-tagged PDF that passes Acrobat's accessibility
 checker satisfies their review. They can be reached at sgshelp@grad.rutgers.edu.
 
-## Known inconsistencies
-
-The style guide and the sample ETD that SGS distributes do not entirely agree.
-The guide requires ACKNOWLEDGEMENTS in capitals while the sample sets it in
-title case, and the September 2025 sample misspells the abstract heading. This
-template follows the guide rather than the sample in both cases. The guide
-also places the optional copyright page *before* the title page, which is
-unusual but is what it specifies.
-
-Requirements change. Save a dated copy of the style guide into `docs/` each
-semester; the older templates went out of date precisely because nobody did.
-
 ## Citing and contributing
 
 If this saved you time, a star helps other students find it. A
