@@ -155,4 +155,6 @@ for. That feedback is the only way a template like this stays current.
 ## License
 
 Released under the MIT License. You are free to use, modify, and redistribute
-it; please keep the header comment in `rudiss.cls`.
+it. Please keep the header comment in `rudiss.cls`.
+
+This is an independent project and is not affiliated with, endorsed by or maintained by Rutgers University or the School of Graduate Studies.
