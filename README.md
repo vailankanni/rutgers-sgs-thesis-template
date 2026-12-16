@@ -2,6 +2,13 @@
 
 [![Open in Overleaf](https://img.shields.io/badge/Open%20in-Overleaf-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https://github.com/vailankanni/rutgers-sgs-thesis-template/archive/refs/heads/main.zip)
 
+Once you click the Open in Overleaf button and the project loads, you can
+delete `README.md`, `CHECKLIST.md`, `CITATION.cff`, and `LICENSE`, which
+LaTeX ignores. Keep everything else: `rudiss.cls` holds the formatting, and
+`dissertation.tex` pulls in `frontmatter/`, `chapters/`, and `appendices/`.
+Overleaf drops empty folders on import, so create `figures/` yourself when
+you add your first figure.
+
 A LaTeX template for PhD dissertations and master's theses at Rutgers
 University–New Brunswick, written to the formatting requirements of the
 [School of Graduate Studies](https://grad.rutgers.edu/academics/graduation/electronic-thesis-and-dissertation-style-guide).
